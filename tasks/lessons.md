@@ -76,3 +76,7 @@
   not just interactive plots: KaTeX renders relatively wider at a larger Reveal scale, so a card that
   fits at 1280x800 can spill at 2560x1440. Let a card size itself to its content (no fixed `width` on
   the `.absolute` div) unless the text is meant to wrap.
+- Never start a render (`quarto render`, `make`, `tar_make`) without first checking whether one is
+  already running (`pgrep -af "quarto|tar_make"`). If one is, don't render; say the edit is ready and
+  let the running render pick it up or ask before re-rendering. Renders in this repo go through
+  `make` (targets), not a bare `quarto render`.
