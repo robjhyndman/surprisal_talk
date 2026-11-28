@@ -9,3 +9,8 @@
 # Figures and videos written by targets (tar_make() regenerates them);
 # hand-made images are in images/
 figs/
+
+# The targets store, metadata included: the metadata must match the local
+# _targets/objects/ and figs/, so a copy from another machine forces needless
+# rebuilds. Ignored here because _targets/.gitignore re-includes meta/meta
+/_targets/
