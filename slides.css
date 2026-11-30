@@ -101,6 +101,10 @@ body.quarto-light,
   font-weight: 700;
 }
 
+.reveal .blue {
+  color: var(--blue);
+}
+
 /* Body text and bullet lists in the same larger text (not the title or
    section slides, the section outlines, the legend cards, nor text in
    columns, which sits beside material sized to match). Paragraphs inside list
