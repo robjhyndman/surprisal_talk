@@ -189,7 +189,7 @@ include_png(tar_read(fig_of_scatter_png))
 ## Surprisals
 
 ::: {.block}
-The **surprisal** of observation $y_i$ under density $f$: [$s_i = -\log f(y_i)$]{.blue}.
+The **surprisal** of observation $y_i$ under density $f$: [$s_i = -\log f(y_i)$]{.alert}.
 :::
 
 ::: {.tight-list}
@@ -239,7 +239,7 @@ Anomalies are observations with extreme surprisal values.
 The probability of an observation at least as unlikely as $y_i$ under $f$:
 
 $$
-  \textcolor{#1d6fa5}{p_i = \mathbb{P}\big(f(Y) \le f(y_i)\big)
+  \textcolor{#c14b14}{p_i = \mathbb{P}\big(f(Y) \le f(y_i)\big)
       = \mathbb{P}\big(-\log f(Y) \ge s_i\big)}, \qquad Y \sim f
 $$
 :::
